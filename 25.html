@@ -1,0 +1,321 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bright Future Academy</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }body {
+  background: #f4f7fb;
+  color: #222;
+  line-height: 1.6;
+}
+
+header {
+  background: #0a2a66;
+  color: white;
+  padding: 20px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 25px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #ffd700;
+}
+
+.hero {
+  background: linear-gradient(rgba(10,42,102,0.7), rgba(10,42,102,0.7)), url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1400&q=80');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 140px 20px;
+}
+
+.hero h1 {
+  font-size: 56px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  max-width: 700px;
+  margin: auto;
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+.hero button {
+  background: #ffd700;
+  border: none;
+  padding: 15px 35px;
+  border-radius: 30px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero button:hover {
+  background: white;
+}
+
+section {
+  padding: 80px 10%;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-title h2 {
+  font-size: 38px;
+  color: #0a2a66;
+  margin-bottom: 10px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card h3 {
+  color: #0a2a66;
+  margin-bottom: 15px;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.about-grid img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+.stats {
+  background: #0a2a66;
+  color: white;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  text-align: center;
+}
+
+.stat-box h3 {
+  font-size: 40px;
+  color: #ffd700;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+form {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  max-width: 700px;
+  margin: auto;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+.submit-btn {
+  background: #0a2a66;
+  color: white;
+  border: none;
+  padding: 15px;
+  width: 100%;
+  border-radius: 10px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+footer {
+  background: #081d47;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+@media(max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+  </style>
+</head>
+<body>  <header>
+    <div class="logo">Bright Future Academy</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#academics">Academics</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>  <section class="hero" id="home">
+    <h1>Shaping Future Leaders</h1>
+    <p>A professional and modern school dedicated to academic excellence, innovation, discipline, and leadership.</p>
+    <button>Apply for Admission</button>
+  </section>  <section id="about">
+    <div class="section-title">
+      <h2>About Our School</h2>
+      <p>Learn more about our mission, values, and achievements.</p>
+    </div><div class="about-grid">
+  <div>
+    <h3 style="font-size:32px;color:#0a2a66;margin-bottom:20px;">Excellence in Education</h3>
+    <p>Bright Future Academy provides quality education from primary to secondary level with a strong focus on discipline, technology, leadership, and academic performance.</p>
+    <br>
+    <p>We believe every learner deserves a supportive environment, experienced teachers, modern facilities, and opportunities to succeed in life.</p>
+  </div>
+  <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=1200&q=80" alt="School Building">
+</div>
+
+  </section>  <section class="stats">
+    <div class="stat-box">
+      <h3>1,200+</h3>
+      <p>Students</p>
+    </div>
+    <div class="stat-box">
+      <h3>80+</h3>
+      <p>Qualified Teachers</p>
+    </div>
+    <div class="stat-box">
+      <h3>98%</h3>
+      <p>Pass Rate</p>
+    </div>
+    <div class="stat-box">
+      <h3>25+</h3>
+      <p>Years of Excellence</p>
+    </div>
+  </section>  <section id="academics">
+    <div class="section-title">
+      <h2>Academic Programs</h2>
+      <p>We provide complete education pathways for learners.</p>
+    </div><div class="cards">
+  <div class="card">
+    <h3>Primary School</h3>
+    <p>Strong foundation in literacy, numeracy, science, and social development.</p>
+  </div>
+  <div class="card">
+    <h3>Secondary School</h3>
+    <p>Comprehensive subjects preparing students for national examinations and university.</p>
+  </div>
+  <div class="card">
+    <h3>Computer Studies</h3>
+    <p>Modern ICT labs helping students gain digital and technology skills.</p>
+  </div>
+  <div class="card">
+    <h3>Sports & Arts</h3>
+    <p>Football, basketball, drama, music, debate, and leadership programs.</p>
+  </div>
+</div>
+
+  </section>  <section id="gallery">
+    <div class="section-title">
+      <h2>School Gallery</h2>
+      <p>Explore our campus, classes, and student activities.</p>
+    </div><div class="gallery">
+  <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=80" alt="Students">
+  <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=80" alt="Library">
+  <img src="https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=800&q=80" alt="Computer Lab">
+  <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80" alt="Classroom">
+</div>
+
+  </section>  <section id="contact">
+    <div class="section-title">
+      <h2>Contact & Admission</h2>
+      <p>Reach out for admissions, fees, or school visits.</p>
+    </div><form>
+  <input type="text" placeholder="Parent / Guardian Name">
+  <input type="email" placeholder="Email Address">
+  <input type="text" placeholder="Phone Number">
+  <select>
+    <option>Select Class Interested In</option>
+    <option>Primary School</option>
+    <option>Secondary School</option>
+    <option>Boarding School</option>
+  </select>
+  <textarea rows="5" placeholder="Your Message"></textarea>
+  <button class="submit-btn">Submit Inquiry</button>
+</form>
+
+  </section>  <footer>
+    <p>© 2026 Bright Future Academy. All Rights Reserved.</p>
+    <p>Email: info@brightfutureacademy.com | Phone: +265 999 123 456</p>
+    <p>Area 36,Lilongwe</p>
+  </footer></body>
+</html>
